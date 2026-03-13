@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ishan Mane | Machine Learning Developer</title>
+    <meta name="description" content="Portfolio of Ishan Mane, a Machine Learning Developer focused on Applied ML, NLP systems, ML pipelines, and deployable AI tools.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="noise-bg"></div>
+    <div class="cursor-glow"></div>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand" onclick="navigateTo('home')">Ishan Mane<span class="dot">.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active" data-target="home">Home</a></li>
+                <li><a href="#projects" class="nav-link" data-target="projects">Projects</a></li>
+                <li><a href="#ml-systems" class="nav-link" data-target="ml-systems">ML Systems</a></li>
+                <li><a href="#github" class="nav-link" data-target="github">GitHub</a></li>
+                <li><a href="#skills" class="nav-link" data-target="skills">Skills</a></li>
+                <li><a href="#insights" class="nav-link" data-target="insights">Insights</a></li>
+                <li><a href="#about" class="nav-link" data-target="about">About</a></li>
+                <li><a href="#contact" class="nav-link" data-target="contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobile-menu-toggle">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="mobile-nav-overlay" id="mobile-nav">
+        <button class="close-menu-btn" id="close-menu-toggle">
+            <i data-lucide="x"></i>
+        </button>
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-nav-link active" data-target="home">Home</a></li>
+            <li><a href="#projects" class="mobile-nav-link" data-target="projects">Projects</a></li>
+            <li><a href="#ml-systems" class="mobile-nav-link" data-target="ml-systems">ML Systems</a></li>
+            <li><a href="#github" class="mobile-nav-link" data-target="github">GitHub</a></li>
+            <li><a href="#skills" class="mobile-nav-link" data-target="skills">Skills</a></li>
+            <li><a href="#insights" class="mobile-nav-link" data-target="insights">Insights</a></li>
+            <li><a href="#about" class="mobile-nav-link" data-target="about">About</a></li>
+            <li><a href="#contact" class="mobile-nav-link" data-target="contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <main class="content-wrapper">
+        <!-- HOME PAGE -->
+        <section id="home" class="page-section active">
+            <div class="hero">
+                <h1 class="hero-title">Building Practical <span class="highlight">Machine Learning Systems</span></h1>
+                <p class="hero-description">
+                    Computer Science student focused on applied machine learning, NLP pipelines, and real-world ML deployments based in Pune, India.
+                </p>
+                
+                <div class="hero-actions">
+                    <button class="btn btn-primary" onclick="navigateTo('projects')">View Projects <i data-lucide="arrow-right" class="icon-sm"></i></button>
+                    <a href="https://github.com/ishanmane0" target="_blank" class="btn btn-outline"><i data-lucide="github" class="icon-sm"></i> GitHub</a>
+                    <a href="https://www.linkedin.com/in/ishan-mane-229173296/" target="_blank" class="btn btn-outline"><i data-lucide="linkedin" class="icon-sm"></i> LinkedIn</a>
+                    <a href="mailto:ishanmane7@gmail.com" class="btn btn-outline"><i data-lucide="mail" class="icon-sm"></i> Email</a>
+                </div>
+
+                <div class="credibility-section mt-5">
+                    <ul class="credibility-list">
+                        <li><i data-lucide="check-circle-2" class="accent-icon"></i> Multiple machine learning projects across NLP, prediction systems, and ML pipelines</li>
+                        <li><i data-lucide="check-circle-2" class="accent-icon"></i> Public GitHub portfolio with active repositories</li>
+                        <li><i data-lucide="check-circle-2" class="accent-icon"></i> Deployable ML applications with reproducible code</li>
+                        <li><i data-lucide="check-circle-2" class="accent-icon"></i> Research exploration in transformer models and small-data ML behavior</li>
+                    </ul>
+                </div>
+
+                <div class="currently-building mt-4">
+                    <div class="building-card">
+                        <div class="building-header">
+                            <div class="pulse-indicator"></div>
+                            <span class="building-badge">Currently Building</span>
+                        </div>
+                        <h3>AI Product Intelligence Platform</h3>
+                        <p>A machine learning platform designed to analyze product feedback, detect emerging trends, and generate automated insights using NLP pipelines and clustering techniques.</p>
+                        <div class="tech-stack mt-3">
+                            <span class="tech-tag">NLP pipelines</span>
+                            <span class="tech-tag">Feature engineering</span>
+                            <span class="tech-tag">Model evaluation</span>
+                            <span class="tech-tag">Scalable ML architecture</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS PAGE -->
+        <section id="projects" class="page-section">
+            <div class="section-header">
+                <h2>Projects</h2>
+                <p>Applied machine learning implementations, NLP systems, and predictive pipelines.</p>
+                <div class="reproducible-notice">
+                    <i data-lucide="info" class="icon-sm"></i> All implementations are reproducible and publicly available on GitHub.
+                </div>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Startup Feedback Analyzer</h3>
+                        <p>Built an NLP pipeline that processes large volumes of startup user feedback and identifies sentiment patterns using TF-IDF feature engineering and machine learning classification models.</p>
+                        
+                        <div class="project-features">
+                            <strong>Key Features:</strong>
+                            <ul class="feature-list mt-1">
+                                <li><i data-lucide="chevron-right" class="icon-xs"></i> Text preprocessing pipeline & TF-IDF feature engineering</li>
+                                <li><i data-lucide="chevron-right" class="icon-xs"></i> Sentiment classification & Insight extraction</li>
+                                <li><i data-lucide="chevron-right" class="icon-xs"></i> Interactive analysis dashboard</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-metrics">
+                            <strong>Evaluation:</strong> Accuracy, Precision, Recall, F1 Score
+                        </div>
+                        
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">NLTK</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">Streamlit</span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/ishanmane0/startup-feedback-analyzer" target="_blank" class="project-link primary"><i data-lucide="github" class="icon-sm"></i> ishanmane0/startup-feedback-analyzer</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>AI Product Intelligence Platform</h3>
+                        <p>Machine learning platform designed to analyze product feedback and detect trends using clustering and NLP techniques.</p>
+                        
+                        <div class="project-features">
+                            <strong>Key Features:</strong>
+                            <ul class="feature-list mt-1">
+                                <li><i data-lucide="chevron-right" class="icon-xs"></i> Feedback clustering & Automated insight extraction</li>
+                                <li><i data-lucide="chevron-right" class="icon-xs"></i> Scalable data preprocessing</li>
+                                <li><i data-lucide="chevron-right" class="icon-xs"></i> Modular ML architecture</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">PyTorch</span>
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">ML pipelines</span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/ishanmane0/ai-product-intelligence" target="_blank" class="project-link primary"><i data-lucide="github" class="icon-sm"></i> ishanmane0/ai-product-intelligence</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Python Feedback Processing Engine</h3>
+                        <p>A modular NLP processing engine designed for scalable feedback analysis and reusable text-processing workflows.</p>
+                        
+                        <div class="project-features">
+                            <strong>Key Features:</strong>
+                            <ul class="feature-list mt-1">
+                                <li><i data-lucide="chevron-right" class="icon-xs"></i> Reusable preprocessing modules</li>
+                                <li><i data-lucide="chevron-right" class="icon-xs"></i> Scalable architecture</li>
+                                <li><i data-lucide="chevron-right" class="icon-xs"></i> Text normalization utilities</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">NLP processing tools</span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/ishanmane0/python-feedback-processing-engine" target="_blank" class="project-link primary"><i data-lucide="github" class="icon-sm"></i> ishanmane0/python-feedback-processing-engine</a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Social Media Ad Classification</h3>
+                        <p>Machine learning classification system designed to predict the success of social media advertisements based on demographic and campaign data.</p>
+                        
+                        <div class="tech-stack mt-auto">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">Matplotlib</span>
+                        </div>
+                    </div>
+                    <div class="project-links mt-3">
+                        <a href="https://github.com/ishanmane0/social_media_ad_classification" target="_blank" class="project-link primary"><i data-lucide="github" class="icon-sm"></i> ishanmane0/social_media_ad_classification</a>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Amazon Reviews Sentiment Analysis</h3>
+                        <p>Sentiment classification model for analyzing Amazon product reviews using NLP preprocessing pipelines and machine learning models.</p>
+                        
+                        <div class="tech-stack mt-auto">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">NLP preprocessing</span>
+                        </div>
+                    </div>
+                    <div class="project-links mt-3">
+                        <a href="https://github.com/ishanmane0/amazon_reviews_sentiment_analysis" target="_blank" class="project-link primary"><i data-lucide="github" class="icon-sm"></i> ishanmane0/amazon_reviews_sentiment_analysis</a>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Used Phones & Tablets Price Prediction</h3>
+                        <p>Regression model designed to estimate prices of used electronic devices based on specifications, age, and brand features.</p>
+                        
+                        <div class="tech-stack mt-auto">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Regression models</span>
+                            <span class="tech-tag">Feature engineering</span>
+                        </div>
+                    </div>
+                    <div class="project-links mt-3">
+                        <a href="https://github.com/ishanmane0/used-phones-and-tablets-prices" target="_blank" class="project-link primary"><i data-lucide="github" class="icon-sm"></i> ishanmane0/used-phones-and-tablets-prices</a>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Bitcoin Price Prediction</h3>
+                        <p>Machine learning time-series exploration project focused on predicting cryptocurrency prices using historical market data.</p>
+                        
+                        <div class="tech-stack mt-auto">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Time-series modeling</span>
+                            <span class="tech-tag">Data analysis</span>
+                        </div>
+                    </div>
+                    <div class="project-links mt-3">
+                        <a href="https://github.com/ishanmane0/bitcoin-prediction" target="_blank" class="project-link primary"><i data-lucide="github" class="icon-sm"></i> ishanmane0/bitcoin-prediction</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MACHINE LEARNING SYSTEMS PAGE -->
+        <section id="ml-systems" class="page-section">
+            <div class="section-header">
+                <h2>Machine Learning Systems</h2>
+                <p>An overview of the end-to-end ML pipeline architecture deployed in my projects.</p>
+            </div>
+            
+            <div class="pipeline-diagram-container">
+                <div class="pipeline-stage">
+                    <div class="stage-icon"><i data-lucide="database"></i></div>
+                    <div class="stage-label">Data Collection</div>
+                </div>
+                <div class="pipeline-arrow"><i data-lucide="arrow-right"></i></div>
+                <div class="pipeline-stage">
+                    <div class="stage-icon"><i data-lucide="filter"></i></div>
+                    <div class="stage-label">Preprocessing</div>
+                </div>
+                <div class="pipeline-arrow"><i data-lucide="arrow-right"></i></div>
+                <div class="pipeline-stage">
+                    <div class="stage-icon"><i data-lucide="cog"></i></div>
+                    <div class="stage-label">Feature Engineering</div>
+                </div>
+                <div class="pipeline-arrow"><i data-lucide="arrow-down" class="mobile-only"></i><i data-lucide="arrow-right" class="desktop-only"></i></div>
+                <div class="pipeline-stage">
+                    <div class="stage-icon"><i data-lucide="cpu"></i></div>
+                    <div class="stage-label">Model Training</div>
+                </div>
+                <div class="pipeline-arrow"><i data-lucide="arrow-right"></i></div>
+                <div class="pipeline-stage">
+                    <div class="stage-icon"><i data-lucide="bar-chart-2"></i></div>
+                    <div class="stage-label">Evaluation</div>
+                </div>
+                <div class="pipeline-arrow"><i data-lucide="arrow-right"></i></div>
+                <div class="pipeline-stage">
+                    <div class="stage-icon"><i data-lucide="server"></i></div>
+                    <div class="stage-label">Deployment</div>
+                </div>
+            </div>
+
+            <div class="architecture-grid mt-5">
+                <div class="arch-card">
+                    <h3><i data-lucide="database" class="icon-sm"></i> Data Ingestion</h3>
+                    <p>Securing reliable data streams and ensuring raw data is effectively accumulated. I prioritize robust data connectors for scalable workflows.</p>
+                </div>
+                <div class="arch-card">
+                    <h3><i data-lucide="filter" class="icon-sm"></i> Data Preprocessing</h3>
+                    <p>Cleaning, normalization, and tokenization (for NLP). Designing modular text-processing scripts to maintain pure data for modelling.</p>
+                </div>
+                <div class="arch-card">
+                    <h3><i data-lucide="cog" class="icon-sm"></i> Feature Engineering</h3>
+                    <p>Transforming raw metrics into high-signal artifacts. Creating dense embeddings, implementing TF-IDF, and extracting nuanced analytical features.</p>
+                </div>
+                <div class="arch-card">
+                    <h3><i data-lucide="cpu" class="icon-sm"></i> Model Training</h3>
+                    <p>Applying rigorous tracking of hyperparameters using frameworks like Scikit-learn and PyTorch to generate robust decision functions.</p>
+                </div>
+                <div class="arch-card">
+                    <h3><i data-lucide="bar-chart-2" class="icon-sm"></i> Model Evaluation</h3>
+                    <p>Testing beyond mere accuracy. Implementing precision, recall, and F1 scores with robust validation splits and testing on out-of-distribution samples.</p>
+                </div>
+                <div class="arch-card">
+                    <h3><i data-lucide="server" class="icon-sm"></i> Model Deployment</h3>
+                    <p>Serving trained models via interactive REST APIs (FastAPI) or integrated data applications (Streamlit) for real-time analytics.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- GITHUB PORTFOLIO PAGE -->
+        <section id="github" class="page-section">
+            <div class="section-header">
+                <h2>GitHub Portfolio</h2>
+                <div class="reproducible-notice">
+                    <i data-lucide="git-branch" class="icon-sm"></i> Username: <a href="https://github.com/ishanmane0" target="_blank" class="highlight">ishanmane0</a>
+                </div>
+                <p>A central hub for transparent algorithms. All implementations are reproducible, well-documented, and publicly available.</p>
+            </div>
+
+            <div class="github-highlights">
+                <div class="highlight-item">
+                    <i data-lucide="activity"></i>
+                    <span>Active machine learning repositories</span>
+                </div>
+                <div class="highlight-item">
+                    <i data-lucide="calendar"></i>
+                    <span>Consistent project development</span>
+                </div>
+                <div class="highlight-item">
+                    <i data-lucide="unlock"></i>
+                    <span>Public machine learning implementations</span>
+                </div>
+            </div>
+
+            <div class="github-grid mt-4">
+                <a href="https://github.com/ishanmane0/startup-feedback-analyzer" target="_blank" class="github-repo-card">
+                    <div class="repo-top">
+                        <i data-lucide="book-open"></i>
+                        <h4>startup-feedback-analyzer</h4>
+                    </div>
+                    <p>NLP pipeline that processes startup feedback using TF-IDF and classification.</p>
+                </a>
+                
+                <a href="https://github.com/ishanmane0/ai-product-intelligence" target="_blank" class="github-repo-card">
+                    <div class="repo-top">
+                        <i data-lucide="book-open"></i>
+                        <h4>ai-product-intelligence</h4>
+                    </div>
+                    <p>Machine learning platform designed to analyze product feedback and detect trends.</p>
+                </a>
+                
+                <a href="https://github.com/ishanmane0/python-feedback-processing-engine" target="_blank" class="github-repo-card">
+                    <div class="repo-top">
+                        <i data-lucide="book-open"></i>
+                        <h4>python-feedback-processing-engine</h4>
+                    </div>
+                    <p>Modular NLP engine designed for scalable feedback analysis workflows.</p>
+                </a>
+                
+                <a href="https://github.com/ishanmane0/social_media_ad_classification" target="_blank" class="github-repo-card">
+                    <div class="repo-top">
+                        <i data-lucide="book-open"></i>
+                        <h4>social_media_ad_classification</h4>
+                    </div>
+                    <p>ML classification system predicting social media advertisement success.</p>
+                </a>
+
+                <a href="https://github.com/ishanmane0/amazon_reviews_sentiment_analysis" target="_blank" class="github-repo-card">
+                    <div class="repo-top">
+                        <i data-lucide="book-open"></i>
+                        <h4>amazon_reviews_sentiment_analysis</h4>
+                    </div>
+                    <p>Sentiment classification for analyzing structured Amazon product reviews.</p>
+                </a>
+
+                <a href="https://github.com/ishanmane0/used-phones-and-tablets-prices" target="_blank" class="github-repo-card">
+                    <div class="repo-top">
+                        <i data-lucide="book-open"></i>
+                        <h4>used-phones-and-tablets-prices</h4>
+                    </div>
+                    <p>Regression pipeline estimating prices of used electronics based on features.</p>
+                </a>
+
+                <a href="https://github.com/ishanmane0/bitcoin-prediction" target="_blank" class="github-repo-card">
+                    <div class="repo-top">
+                        <i data-lucide="book-open"></i>
+                        <h4>bitcoin-prediction</h4>
+                    </div>
+                    <p>Time-series exploration focused on predicting cryptocurrency valuations.</p>
+                </a>
+                
+                <a href="https://github.com/ishanmane0" target="_blank" class="github-repo-card view-all">
+                    <div class="repo-top center">
+                        <h4>View all on GitHub <i data-lucide="arrow-right" class="icon-sm"></i></h4>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- TECHNICAL SKILLS PAGE -->
+        <section id="skills" class="page-section">
+            <div class="section-header">
+                <h2>Technical Skills</h2>
+                <p>My toolkit for constructing scalable models, deploying applications, and processing vast datasets.</p>
+            </div>
+            
+            <div class="skills-container mt-4">
+                <div class="skill-group">
+                    <div class="skill-group-header">
+                        <i data-lucide="brain-circuit"></i>
+                        <h3>Machine Learning</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">PyTorch</span>
+                        <span class="skill-tag">Regression models</span>
+                        <span class="skill-tag">Classification models</span>
+                        <span class="skill-tag">Clustering</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <div class="skill-group-header">
+                        <i data-lucide="file-text"></i>
+                        <h3>Natural Language Processing</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Text preprocessing</span>
+                        <span class="skill-tag">Tokenization</span>
+                        <span class="skill-tag">TF-IDF</span>
+                        <span class="skill-tag">Sentiment analysis</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <div class="skill-group-header">
+                        <i data-lucide="code"></i>
+                        <h3>Programming</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">Data analysis</span>
+                        <span class="skill-tag">Data visualization</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <div class="skill-group-header">
+                        <i data-lucide="wrench"></i>
+                        <h3>Tools</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Streamlit</span>
+                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag">Docker</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESEARCH & INSIGHTS PAGE -->
+        <section id="insights" class="page-section">
+            <div class="section-header">
+                <h2>Research & Insights</h2>
+                <p>Technical writing surrounding the transition of AI from notebook concepts to resilient, deployed reality.</p>
+            </div>
+            
+            <div class="insights-list">
+                <article class="insight-card">
+                    <div class="insight-meta">
+                        <span class="insight-category">Deployment</span>
+                    </div>
+                    <h3 class="insight-title">Lessons from Deploying My First Machine Learning Application</h3>
+                    <p class="insight-excerpt">Transitioning models into real-world constraints reveals unexpected difficulties revolving around environment consistency, latency tracking, and building end-to-end integration patterns.</p>
+                    <a href="#" class="read-more">Read Article <i data-lucide="arrow-right" class="icon-sm"></i></a>
+                </article>
+
+                <article class="insight-card">
+                    <div class="insight-meta">
+                        <span class="insight-category">Research</span>
+                    </div>
+                    <h3 class="insight-title">Challenges of Machine Learning with Small Datasets</h3>
+                    <p class="insight-excerpt">Approaching machine learning limitations when dealing with scarce labels. A dive into regularization, leveraging strong priors, and effectively using cross-validation oversampling techniques.</p>
+                    <a href="#" class="read-more">Read Article <i data-lucide="arrow-right" class="icon-sm"></i></a>
+                </article>
+                
+                <article class="insight-card">
+                    <div class="insight-meta">
+                        <span class="insight-category">Architecture</span>
+                    </div>
+                    <h3 class="insight-title">Feature Engineering vs Model Complexity in Applied ML Systems</h3>
+                    <p class="insight-excerpt">Why throwing more parameters at an applied problem is often suboptimal compared to principled feature engineering in domains like tabular data and structural text analytics.</p>
+                    <a href="#" class="read-more">Read Article <i data-lucide="arrow-right" class="icon-sm"></i></a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ABOUT PAGE -->
+        <section id="about" class="page-section">
+            <div class="about-container">
+                <div class="about-content">
+                    <div class="section-header align-left">
+                        <h2>About Me</h2>
+                    </div>
+                    
+                    <div class="about-text">
+                        <p>
+                            I am a <strong>Computer Science student based in Pune, India</strong>, deeply focused on applied machine learning systems and practical AI deployment.
+                        </p>
+                        <p>
+                            While I enjoy diving into the complex mathematics of models, I am most interested in building scalable machine learning tools that transform raw, unstructured data into actionable, business-ready insights.
+                        </p>
+                        
+                        <div class="focus-section mt-4">
+                            <h4>Focus Areas</h4>
+                            <ul class="focus-list mt-2">
+                                <li><i data-lucide="crosshair" class="icon-sm"></i> Machine learning pipelines</li>
+                                <li><i data-lucide="crosshair" class="icon-sm"></i> Natural language processing</li>
+                                <li><i data-lucide="crosshair" class="icon-sm"></i> Applied ML systems</li>
+                                <li><i data-lucide="crosshair" class="icon-sm"></i> Real-world ML experimentation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-visual">
+                    <div class="abstract-shape">
+                        <div class="glass-panel">
+                            <i data-lucide="terminal" class="code-icon"></i>
+                            <pre><code><span class="keyword">class</span> <span class="class-name">IshanMane</span>:
+    <span class="keyword">def</span> <span class="method">__init__</span>(self):
+        self.location = <span class="string">"Pune, India"</span>
+        self.role = <span class="string">"ML Builder"</span>
+        self.major = <span class="string">"Computer Science"</span>
+        
+    <span class="keyword">def</span> <span class="method">execute</span>(self, data):
+        features = self.engineer(data)
+        model = self.train(features)
+        <span class="keyword">return</span> self.deploy(model)</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT PAGE -->
+        <section id="contact" class="page-section">
+            <div class="section-header">
+                <h2>Get in Touch</h2>
+                <p>Interested in collaborating on a machine learning application, or just discussing ML systems? Reach out to me below.</p>
+            </div>
+            
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <a href="mailto:ishanmane7@gmail.com" class="contact-card">
+                        <div class="contact-icon-wrapper">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>ishanmane7@gmail.com</p>
+                        </div>
+                    </a>
+                    
+                    <a href="https://github.com/ishanmane0" target="_blank" class="contact-card">
+                        <div class="contact-icon-wrapper">
+                            <i data-lucide="github"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>GitHub</h3>
+                            <p>@ishanmane0</p>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.linkedin.com/in/ishan-mane-229173296/" target="_blank" class="contact-card">
+                        <div class="contact-icon-wrapper">
+                            <i data-lucide="linkedin"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>LinkedIn</h3>
+                            <p>in/ishan-mane-229173296</p>
+                        </div>
+                    </a>
+
+                    <div class="contact-card">
+                        <div class="contact-icon-wrapper">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>Available upon request</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" required placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="your.email@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="How can we collaborate?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Message <i data-lucide="send" class="icon-sm"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Ishan Mane. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://github.com/ishanmane0" target="_blank"><i data-lucide="github" class="icon-sm"></i> ishanmane0</a>
+                <a href="https://www.linkedin.com/in/ishan-mane-229173296/" target="_blank"><i data-lucide="linkedin" class="icon-sm"></i> LinkedIn</a>
+                <a href="mailto:ishanmane7@gmail.com"><i data-lucide="mail" class="icon-sm"></i> Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
